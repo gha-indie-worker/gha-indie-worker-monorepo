@@ -1,9 +1,9 @@
-/target
-/node_modules
-/build
-/.dart_tool
-/coverage
+target/
+.idea/
+.vscode/
+*.iml
 .DS_Store
+*.log
 .env
 .env.*
 !.env.example
@@ -14,17 +14,14 @@ Cargo.lock
 # bootstrap and must never make the pinned source checkout appear dirty.
 /.zed/
 /zed_modules/
-
 # ores-compose / IndieBuild runtime state: fetched source trees, build
 # outputs, job logs and durable report intents remain operator-local.
 /.ores/
-
 # Repository-local temporary data and authorized Git worktrees
 tmp
 temp
 tmp/worktrees
 temp/worktrees
-
 # Local temporary directories and repository-owned worktrees
 tmp/
 temp/
