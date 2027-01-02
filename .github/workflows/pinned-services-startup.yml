@@ -69,4 +69,4 @@ jobs:
         shell: bash
         run: |
           echo "PASS: pinned public-source binaries and localhost startup smoke"
-          echo "NOT_EXECUTED: Zed archive verification, ores-compose deployment, hardened web #38 until merged"
+          echo "NOT_EXECUTED: Zed archive verification, ores-compose deployment"
